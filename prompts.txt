@@ -1,0 +1,40 @@
+PROMPT 1 – UGC Hook Generator
+
+Act as a professional UGC content creator.
+
+Business:
+Bright Future Coaching Centre
+
+Generate 10 short Instagram Reel hooks.
+
+Requirements:
+- Natural tone
+- Student perspective
+- Attention grabbing
+- Maximum 10 words each
+
+PROMPT 2 – UGC Script Generator
+
+Act as a UGC creator making an Instagram Reel ad.
+
+Business:
+Bright Future Coaching Centre
+
+Service:
+NEET Coaching
+
+Framework:
+Hook → Problem → Solution → Result → CTA
+
+Length:
+30 seconds
+
+Tone:
+Friendly and authentic
+
+PROMPT 3 – CTA Generator
+
+Generate 10 call-to-action lines for a coaching institute.
+
+Tone:
+Encouraging
